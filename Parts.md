@@ -1,4 +1,3 @@
-# Parts
 The parts tab, accessed from the toolbar or `⌘1`, displays your parts collection, whether standalone parts or from sets.
 
 ## Grid
