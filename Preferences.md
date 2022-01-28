@@ -1,5 +1,4 @@
-# Preferences
-Press ⌘, to open Brick Collector preferences.
+Press `⌘,` to open Brick Collector preferences.
 
 ## Rebrickable API Key
 Brick Collector uses the Rebrickable API to retrieve data on behalf of the user via their API Key. You can obtain an API Key at https://rebrickable.com/api/ and paste it into the text field. Without a valid key, attempts to search for parts and sets to add to your collection will not work.
@@ -14,7 +13,7 @@ Controls what names are used in the app to refer to brick colors. It swaps names
 LEGO occasionally introduces new colors. Brick Collector polls for new color data on a weekly basis, but this button can be used to do it sooner. If you have a new set, running this will make sure parts are displayed with the right color names and samples.
 
 ## Default Part Addition
-Determines which search option is selected by default when the Add Part menu is opened. Learn more about search options {{here}}. Searching **by Element ID* is the default choice.
+Determines which search option is selected by default when the Add Part menu is opened. Learn more about search options [here](https://github.com/doug-salvati/Brick-Collector/wiki/Parts/). Searching **by Element ID* is the default choice.
 
 ## Display Set Suffixes
 Sets are identified on Rebrickable and elsewhere with their set number from the box, as well as a suffix (usually '-1') to accommodate for alternate or updated product versions, or sets from a collection.
