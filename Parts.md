@@ -1,5 +1,5 @@
 # Parts
-The parts tab, accessed from the toolbar, displays your parts collection, whether standalone parts or from sets.
+The parts tab, accessed from the toolbar or `⌘1`, displays your parts collection, whether standalone parts or from sets.
 
 ## Grid
 Each card in the grid represents a unique part and shows an image (if applicable), the quantity, and a swatch clarifying the color. You can click on a part to see more and make changes.
