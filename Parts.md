@@ -17,6 +17,6 @@ If you have a loose part to add, press the + icon in the top right corner, or pr
 When search results appear, click the circle on each part icon to check the part as one you want to add, then press the Add Parts button.
 
 ## Part Feature
-Click on a part image on the main grid to access its feature. The quantity, name, ID, color, and image of the part are shown on the right. Use the arrow icons next to the quantity, or `⌘[` and `⌘]` to modify the quantity of the part. You cannot set the quantity lower than the amount that are included in your sets. Press the 'Save' button or `⌘\` to commit the change. Press the trash icon to delete the part, although this cannot be done if a set is still in the collection which contains the part.
+Click on a part image on the main grid to access its feature. The quantity, name, ID, color, and image of the part are shown on the left. Use the arrow icons next to the quantity, or `⌘[` and `⌘]` to modify the quantity of the part. You cannot set the quantity lower than the amount that are included in your sets. Press the 'Save' button or `⌘\` to commit the change. Press the trash icon to delete the part, although this cannot be done if a set is still in the collection which contains the part.
 
 On the right side is a breakdown of the quantity of the part that come from sets versus parts that are loose or spare. All sets containing the part are be displayed with their quantity contained, and they can be clicked to switch to the feature page for that set. Press 'Close' or `esc` to return to the parts grid.
