@@ -16,7 +16,7 @@ Enter the set ID from the box to search. Use the 'suffix' dropdown to select an 
 * **Add Set**: Press this button to review the list of parts in the set and confirm to add the set and its parts to your collection. Note this does not include spare parts.
 * **Add Spare Parts**: Press this button to review the list of spare parts typically included with the set. Confirm to add them as loose parts in your collection.
 
-## Ste Feature
+## Set Feature
 Click on a set image on the main grid to access its feature. The quantity, ID, name, theme, and image of the set are shown on the left. Use the arrow icons next to the quantity, or `⌘[` and `⌘]`, to modify the quantity of the set. Press the 'Save' button or `⌘\` to commit the change. Press the trash icon to delete the set and all its parts.
 
 On the right side is a breakdown of the parts in the set. All parts are displayed with their quantity, and they can be clicked to switch to the feature page for that part. Press 'Close' or `esc` to return to the sets grid.
