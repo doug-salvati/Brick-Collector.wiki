@@ -19,6 +19,9 @@ the ID that identifies a type of part, and all colors of that part will be retur
 
 When search results appear, toggle the checkbox on each part you want to add, then press the Add Parts button. You can modify the quantity to add using the picker. If you searched by set, the count will be automatically set to the quantity in the set, but you can change it to whatever you want. This makes it easy to add an incomplete set as loose parts.
 
+### Custom Parts
+Click the 'Custom...' button or use Collection > Add Custom Part... to open the Custom Part window. Enter the part's name, choose a color, and optionally upload an image and the part will be added to your collection like a standard part. Instead of an ID, 'Custom Part' will be displayed on the Part Feature page.
+
 ## Part Feature
 Click on a part image on the main grid to access its feature. The quantity, name, ID, color, and image of the part are shown on the left. Use the arrow icons next to the quantity, or `⌘[` and `⌘]` to modify the quantity of the part. You can also press the '+' button to the left of the trash to bulk add more of the part to your collection. You cannot set the quantity lower than the amount that are included in your sets. Press the 'Save' button or `↩` to commit the change. Press the trash icon to delete the part, although this cannot be done if a set is still in the collection which contains the part.
 
